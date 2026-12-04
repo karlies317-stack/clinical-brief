@@ -1,0 +1,69 @@
+{
+  "updated": "2026-11-29",
+  "mode": "seed",
+  "stories": [
+    {
+      "cat": "Science",
+      "title": "FDA authorizes new endocrine treatment for early-stage breast cancer",
+      "source": "FDA",
+      "date": "2026-11-23",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "summary": "The agency approved giredestrant for a defined post-surgery patient population.",
+      "why": "Compare recurrence outcomes with overall survival and consider who qualifies."
+    },
+    {
+      "cat": "Business",
+      "title": "Rural clinics face financial pressure despite meeting chronic care demand",
+      "source": "Healthcare Dive",
+      "date": "2026-11-24",
+      "url": "https://www.healthcaredive.com/news/rural-health-orgs-keep-pace-with-chronic-care-demand-but-medicaid-cuts-cou/875567/",
+      "summary": "Reporting on a healthcare data company’s analysis of rural practices.",
+      "why": "Connect reimbursement, chronic disease burden and access to care."
+    },
+    {
+      "cat": "Policy & ethics",
+      "title": "A policy and research roundup from November 25",
+      "source": "KFF Health News",
+      "date": "2026-11-25",
+      "url": "https://kffhealthnews.org/morning-briefing/wednesday-november-25-2026/",
+      "summary": "Includes reporting on mortality disparities and other health research.",
+      "why": "Look for the original research behind each finding."
+    },
+    {
+      "cat": "Innovation",
+      "title": "Key takeaways from the HLTH healthcare conference",
+      "source": "Healthcare Dive",
+      "date": "2026-11-20",
+      "url": "https://www.healthcaredive.com/news/ai-affordability-glp-1s-longevity-hlth-2026-takeaways/875048/",
+      "summary": "An industry overview covering AI, affordability and emerging services.",
+      "why": "Assess whether innovation addresses clinical needs and access, not just market excitement."
+    },
+    {
+      "cat": "Training",
+      "title": "How medical education might adapt to AI",
+      "source": "AAMC",
+      "date": "2026-11-07",
+      "url": "https://www.aamc.org/news/ai-takes-bigger-role-medical-care-what-should-medical-students-learn",
+      "summary": "Background reading: an expert discussion on clinical judgment and future curricula.",
+      "why": "Reflect on which skills future physicians should learn alongside AI literacy."
+    },
+    {
+      "cat": "Training",
+      "title": "Medicare-supported residency positions allocated",
+      "source": "AAMC",
+      "date": "2026-11-10",
+      "url": "https://www.aamc.org/news/press-releases/cms-announces-distribution-last-medicare-supported-graduate-medical-education-residency-positions",
+      "summary": "Background reading: AAMC describes the final distribution under a 2021 law.",
+      "why": "Understand how residency funding can constrain physician supply."
+    },
+    {
+      "cat": "Business",
+      "title": "Medicare accountable care program reports savings",
+      "source": "Healthcare Dive",
+      "date": "2026-11-20",
+      "url": "https://www.healthcaredive.com/news/medicare-aco-program-posts-25b-in-savings-as-cms-pushes-growth/875312/",
+      "summary": "Reporting on Medicare ACO performance and participation.",
+      "why": "Explore the difference between gross savings, net savings and quality outcomes."
+    }
+  ]
+}
