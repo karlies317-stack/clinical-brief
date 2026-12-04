@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-04T06:22:37.072192+00:00",
+  "updated": "2026-12-04T14:30:26.435298+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
-      "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
+      "title": "Gearing up for the first FDA-approved psychedelics",
+      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-03T19:38:50+00:00",
+      "date": "2026-12-04T14:25:39+00:00",
       "cat": "Science"
     },
     {
@@ -20,17 +20,17 @@
       "cat": "Business"
     },
     {
-      "title": "Medicare payment reform belongs in year-end legislative package",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNkgxUHFpdHNHc2JoUF9RU09fcGV1VElvNk15NC0wRUFtUjNFTmhJOXBKU1BBOXhzVzJHeUJTWGtYbkFrMFZYek5sdkJobnpLdldBZGlqdmYtYUc2dlN5aUIyZkVYY2VxTHpsSFR3eThlTFNhYnByMVRHV0lkajctdXJCbklDdXhETVU5VjlFMFEzMDJnUGhJQlJzSl9pVjFUbUlseA?oc=5",
+      "title": "When a research year makes sense for medical students in the Match",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmw5OUREUy0tWmtKSm1yaTBWbUdmR1RCUVVHZlBsNEhNTzF2eFBUbmFRMVp6bi0yYmI1OEVaTGF0RUtsVVNTVnF3OGNNWlBER0YyMVlJUXdZQjRzbVhYcUIxU3dxbVZYQjl5MzNXeHRoX0V0V1l1NDFRbnhKdW02U1F3NEZfU3loZmhHSEM0QU5tRmt3bll0NXE5d3dfZmZ3TnBva1ltb1RXNGxwc3Y1eUJKQnkyUQ?oc=5",
       "source": "AMA",
-      "date": "2026-12-03T13:36:04+00:00",
+      "date": "2026-12-04T13:07:55+00:00",
       "cat": "Training"
     },
     {
-      "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
-      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-03T15:35:51+00:00",
+      "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
+      "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+      "source": "KFF Health News",
+      "date": "2026-12-04T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
@@ -41,10 +41,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
-      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+      "title": "New NIH proposal would get research in public much earlier",
+      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-03T16:00:00+00:00",
+      "date": "2026-12-04T13:16:31+00:00",
       "cat": "Science"
     },
     {
@@ -55,17 +55,17 @@
       "cat": "Business"
     },
     {
-      "title": "What Happens When Medical AI Meets the Patient | Shared Decision Making and Communication | JN Learning",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOE9yQzhqR0k0a2hFSU8wS185a1U2cFJZeXpiYXRDYmpEdXJEU1ltMVhLaGtvTU5neFlrNnNyZWRLMVQzejJsMlRuOTM2Umo4am9mT1VKOGVrSjFPMlFaVko5S2JTaW5lSnUyYg?oc=5",
+      "title": "Medicare payment reform belongs in year-end legislative package",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNkgxUHFpdHNHc2JoUF9RU09fcGV1VElvNk15NC0wRUFtUjNFTmhJOXBKU1BBOXhzVzJHeUJTWGtYbkFrMFZYek5sdkJobnpLdldBZGlqdmYtYUc2dlN5aUIyZkVYY2VxTHpsSFR3eThlTFNhYnByMVRHV0lkajctdXJCbklDdXhETVU5VjlFMFEzMDJnUGhJQlJzSl9pVjFUbUlseA?oc=5",
       "source": "AMA",
-      "date": "2026-12-03T16:13:36+00:00",
+      "date": "2026-12-03T13:36:04+00:00",
       "cat": "Training"
     },
     {
-      "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
-      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
+      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-03T09:30:00+00:00",
+      "date": "2026-12-04T09:30:00+00:00",
       "cat": "Policy & ethics"
     },
     {
@@ -76,10 +76,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
-      "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
+      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-03T15:37:17+00:00",
+      "date": "2026-12-04T09:30:00+00:00",
       "cat": "Science"
     },
     {
@@ -90,17 +90,17 @@
       "cat": "Business"
     },
     {
-      "title": "AI joins the OR staff with an assignment: Increase patient safety",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2JWelRkRWtHMWwwem5xNGJTRmRhd1BjVFJkZWs0TU5vMXdLRDlzanZ6LXVWTjI2ZE42SnNVZ3JGS2JBYVMxYWlpM1RvUU5UbExCRmdVYW93dkJqNzE4VkV2X2l5Q3hpUWhranhTcEEzSVVISml4ZlR6ZUJqY3lTOUJCUUw?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-03T14:24:06+00:00",
+      "title": "What Happens When Medical AI Meets the Patient | Shared Decision Making and Communication | JN Learning",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOE9yQzhqR0k0a2hFSU8wS185a1U2cFJZeXpiYXRDYmpEdXJEU1ltMVhLaGtvTU5neFlrNnNyZWRLMVQzejJsMlRuOTM2Umo4am9mT1VKOGVrSjFPMlFaVko5S2JTaW5lSnUyYg?oc=5",
+      "source": "AMA",
+      "date": "2026-12-03T16:13:36+00:00",
       "cat": "Training"
     },
     {
-      "title": "Listen to the Latest ‘KFF Health News Minute’",
-      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-      "source": "KFF Health News",
-      "date": "2026-12-03T10:00:03+00:00",
+      "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
+      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-03T15:35:51+00:00",
       "cat": "Policy & ethics"
     },
     {
