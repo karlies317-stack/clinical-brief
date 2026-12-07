@@ -1,22 +1,57 @@
 {
-  "updated": "2026-12-06T14:14:53.119064+00:00",
+  "updated": "2026-12-07T14:34:17.190556+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "One in five cancers may share the same hidden weakness",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+      "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-07T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Why connected payments are healthcare’s next efficiency opportunity",
+      "url": "https://www.healthcaredive.com/spons/why-connected-payments-are-healthcares-next-efficiency-opportunity/875583/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-07T10:00:00+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-07T09:30:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+      "source": "KFF Health News",
+      "date": "2026-12-07T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-07T14:00:12+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-06T12:31:54+00:00",
+      "date": "2026-12-07T09:20:21+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQjNMZVppY3VJdGZxTlc2ajJoQmcyYm9nMEZmS2VhYlJTeU5NbW1PMm44UHV1RUJQQ3YyeXdRZDVJX0M4N3ljQ2p1M1pGV29LWmJYeWZiZE9VdjJMdXo0cG5rTnpDbTRwNHlIN0hZbXBQMnlNLVQwU0ZvbDJzZldLQU5MSkg4REhXcEdudVF4bll3OVp4cFdhLTZqbFJiZ0lmQUdwdDlSVmNQaTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
       "source": "CMS",
-      "date": "2026-12-06T00:01:24+00:00",
+      "date": "2026-12-07T00:00:48+00:00",
       "cat": "Business"
     },
     {
@@ -27,31 +62,31 @@
       "cat": "Training"
     },
     {
-      "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
-      "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
-      "source": "KFF Health News",
-      "date": "2026-12-05T10:00:00+00:00",
+      "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-07T09:30:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "STAT+: Hospital use of generative AI explodes, data show",
-      "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-03T16:25:47+00:00",
+      "title": "States are writing their own playbook as federal health AI rules remain murky",
+      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-07T13:45:45+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+      "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-06T04:19:35+00:00",
+      "date": "2026-12-07T08:48:28+00:00",
       "cat": "Science"
     },
     {
-      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-      "url": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+      "title": "Healthcare’s emerging tech-enabled model can elevate human connection",
+      "url": "https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/",
       "source": "Healthcare Dive",
-      "date": "2026-12-04T19:28:24+00:00",
+      "date": "2026-12-07T10:00:00+00:00",
       "cat": "Business"
     },
     {
@@ -62,52 +97,17 @@
       "cat": "Training"
     },
     {
-      "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
-      "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+      "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
+      "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
       "source": "KFF Health News",
-      "date": "2026-12-04T10:00:00+00:00",
+      "date": "2026-12-05T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "FDA must keep pace with ‘revolutionary’ robotic tech, CDRH director says",
-      "url": "https://www.medtechdive.com/news/fda-must-keep-pace-with-revolutionary-robotic-tech-cdrh-director-says/876344/",
+      "title": "The letter nobody wants: Why cybersecurity is stalling medical device submissions",
+      "url": "https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
       "source": "MedTech Dive",
-      "date": "2026-12-03T20:27:41+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-05T23:50:41+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "OpenEvidence rolls out free EHR integration for US hospitals",
-      "url": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-04T16:26:35+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Securing Funding for Graduate Medical Education H-310.917",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSVJvbTR6UmZQY29qRkliRmNUX05xcm9fNlJfS1ZWS2ZtTWxVSVd1UkduUG5hU3VqS2doZTluMDR1OG5UMGR6dHgydTZqRW95SXRfSWhDOUFMazJPaWNiZW9pQTI4ZkJBTXk1TE1wM1RiYUhlQU5zXy1uekJWTGJ5OWNkc1NYbGlGTjJ0NTVEMWQwYUky?oc=5",
-      "source": "AMA",
-      "date": "2026-12-05T09:42:28+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-04T09:30:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "Period, pregnancy tracker Flo Health pushes into telehealth with Elektra acquisition",
-      "url": "https://www.healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-03T16:42:39+00:00",
+      "date": "2026-12-07T10:00:00+00:00",
       "cat": "Innovation"
     }
   ]
