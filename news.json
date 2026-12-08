@@ -1,22 +1,57 @@
 {
-  "updated": "2026-12-07T14:34:17.190556+00:00",
+  "updated": "2026-12-08T14:29:42.945945+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
-      "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-07T09:30:00+00:00",
+      "date": "2026-12-08T09:30:00+00:00",
       "cat": "Science"
     },
     {
-      "title": "Why connected payments are healthcare’s next efficiency opportunity",
-      "url": "https://www.healthcaredive.com/spons/why-connected-payments-are-healthcares-next-efficiency-opportunity/875583/",
+      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN2p6SmVEMjc1Ul9rV19BSmJ5NEoyYjNIQUhBQWhZTWVDeFV5WUJHeFdULTZpaEttb3RSUTJ1RFRxdFpSSWR3YTJJWE5TSU1uZzJVVjVOME01R1BPVEJ6cnQ5RVJkT3dndDdsS3hxeHRzdERlbUoxMjUzZVVsR3F3NWJEamNFdzBhVDdzYTBTemxTcDFsQnpfV1dIR0Zvdlk3M0o4RksybWlRSlhNUUViODJWQThFQ1VGX2JLVDh6Vi0xUTY4ZkRuckJCZnFyLXFhaXZNRWxhQWJESmltM3g0b3NQTURhLWljb3hhNEdpcmJlRkJuc1lFZVVPZFFtbEhISFBiRXZUTQ?oc=5",
+      "source": "CMS",
+      "date": "2026-12-08T01:11:15+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "How medical student interest in research, teaching changes in UME",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVRzYVA0VGVyRG5jekRTS0hhay1zR28zcnBZaUxnbEt5UDNiUUQxZXpWYVh0X0ZUdS0ySmI4SWFrcU1DTklneWgtc3NiMEM4RGJIRzRiVWtnam05aDU3WEVDN2lPRTc3cFRqT0dFS3p1ZTg5aVRJVVdWZktlRk1JbExya2NZUmFSbXhpYXpQOG50cWxPVzNCV0JtVHFEZ0M2V1J4ZjJuYmNZbHZsNlVsZUtsb21Vb3R5eDJsQ3gxdWw?oc=5",
+      "source": "AMA",
+      "date": "2026-12-07T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-08T01:10:34+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-08T12:30:59+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "Opinion: Who gets to say no to genetically modified mosquitoes?",
+      "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-08T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
+      "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
       "source": "Healthcare Dive",
-      "date": "2026-12-07T10:00:00+00:00",
+      "date": "2026-12-07T15:44:18+00:00",
       "cat": "Business"
     },
     {
@@ -27,10 +62,45 @@
       "cat": "Training"
     },
     {
-      "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
-      "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+      "title": "Getting Health Advice From Influencers? Here’s How You Know Who To Trust",
+      "url": "https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/",
       "source": "KFF Health News",
-      "date": "2026-12-07T10:00:00+00:00",
+      "date": "2026-12-08T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
+      "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-08T09:30:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "Popular sweeteners may have hidden effects that last for generations",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-08T04:37:14+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "AMA, AAMC up in arms over new accreditation rule",
+      "url": "https://www.healthcaredive.com/news/ama-aamc-up-in-arms-over-new-accreditation-rule/876317/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-08T13:40:25+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Healthcare employers are scrambling to fill these physician jobs",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTV9OM3BaWWpCaXlhc1d2RWxsVEJnSWx5SEhlVG45bHFZMnNRbmg2cHZMN2NKdEdnbERCeUZZc3J2eW1BbXBMZVBjQUt3RFNlVGVHckw0ZGM5Snd1Wl9yMm1oWGRUNlo5RFgyVnJzSTRoVUdoWkxEa252ZThfNkZfRkgzVUJ4V3hwUFJTZ3JnQXFldTR2cFdFV1Vzc25ZOGhuNEdJRE1KNkRHNXdHNG5kQ2MwbTZ3YWdodjZMYg?oc=5",
+      "source": "AMA",
+      "date": "2026-12-08T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "What The Democratic Turn in Texas Means for Abortion Access",
+      "url": "https://kffhealthnews.org/elections/texas-abortion-midterms-democratic-sweep-hinojosa-johnson-legislature/",
+      "source": "KFF Health News",
+      "date": "2026-12-08T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
@@ -38,76 +108,6 @@
       "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
       "source": "STAT",
       "date": "2026-12-07T14:00:12+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-07T09:20:21+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
-      "source": "CMS",
-      "date": "2026-12-07T00:00:48+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Second Annual Business Meeting of the Medical School-Teaching Hospital Section",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlOdDhaVWQ3UlRnc2lhSnJwMmVGaDB0WUhBTFdjTnpsQy1OWlFwNWRPRGdReDcxSDR0S2M1SUxmaEFhYjBFclNxNFBsNTdqVVJoVnJ2NFVhUE9xYUlMWVM0MFNVUVdCZGJfTVg1eUhhSTVWZWRoZ0M4VzliM0I4OA?oc=5",
-      "source": "Academic Medicine",
-      "date": "2026-12-04T13:39:13+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
-      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-07T09:30:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "States are writing their own playbook as federal health AI rules remain murky",
-      "url": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-07T13:45:45+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-07T08:48:28+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Healthcare’s emerging tech-enabled model can elevate human connection",
-      "url": "https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-07T10:00:00+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "When a research year makes sense for medical students in the Match",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmw5OUREUy0tWmtKSm1yaTBWbUdmR1RCUVVHZlBsNEhNTzF2eFBUbmFRMVp6bi0yYmI1OEVaTGF0RUtsVVNTVnF3OGNNWlBER0YyMVlJUXdZQjRzbVhYcUIxU3dxbVZYQjl5MzNXeHRoX0V0V1l1NDFRbnhKdW02U1F3NEZfU3loZmhHSEM0QU5tRmt3bll0NXE5d3dfZmZ3TnBva1ltb1RXNGxwc3Y1eUJKQnkyUQ?oc=5",
-      "source": "AMA",
-      "date": "2026-12-04T13:07:55+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
-      "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
-      "source": "KFF Health News",
-      "date": "2026-12-05T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "The letter nobody wants: Why cybersecurity is stalling medical device submissions",
-      "url": "https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
-      "source": "MedTech Dive",
-      "date": "2026-12-07T10:00:00+00:00",
       "cat": "Innovation"
     }
   ]
