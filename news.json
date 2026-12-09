@@ -1,22 +1,57 @@
 {
-  "updated": "2026-12-08T14:29:42.945945+00:00",
+  "updated": "2026-12-09T15:04:18.612450+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
-      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-08T09:30:00+00:00",
+      "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-09T09:46:59+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN2p6SmVEMjc1Ul9rV19BSmJ5NEoyYjNIQUhBQWhZTWVDeFV5WUJHeFdULTZpaEttb3RSUTJ1RFRxdFpSSWR3YTJJWE5TSU1uZzJVVjVOME01R1BPVEJ6cnQ5RVJkT3dndDdsS3hxeHRzdERlbUoxMjUzZVVsR3F3NWJEamNFdzBhVDdzYTBTemxTcDFsQnpfV1dIR0Zvdlk3M0o4RksybWlRSlhNUUViODJWQThFQ1VGX2JLVDh6Vi0xUTY4ZkRuckJCZnFyLXFhaXZNRWxhQWJESmltM3g0b3NQTURhLWljb3hhNEdpcmJlRkJuc1lFZVVPZFFtbEhISFBiRXZUTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeV9FWU11aGwtN3JqLTExX0c3eUxmS0xnbi1NTTdIZDNfOWRtNjRTd3R2WUNXNkNheW9BRlNDTDhHQllSZnh2NXFXcWItMzRfdzlKdlhwRTJweDJ6UE5nUkZXQzJCQmlL?oc=5",
       "source": "CMS",
-      "date": "2026-12-08T01:11:15+00:00",
+      "date": "2026-12-08T21:08:13+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Navigating problems, phenomena, and theories: the Abstracting-Contextualizing Model of Mentoring for theory Use in Medical Education",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KbjU1dkQ5MWp4cnRGaUs1Wk1NdGcyNGJUa2xiclFPM2FQTXNwX1U4VW5OTGRwN1c4cXJwTl84THJkY29rcHhKVVROTHc5ZmkxR0ZjNDlPcE13eXktUGw2VGVJSWt4UWVKWTFjc2stRUZjNVhIVzc3Yg?oc=5",
+      "source": "Academic Medicine",
+      "date": "2026-12-09T11:20:48+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
+      "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/",
+      "source": "KFF Health News",
+      "date": "2026-12-09T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-09T09:30:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+      "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-09T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
+      "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-08T16:12:54+00:00",
       "cat": "Business"
     },
     {
@@ -41,24 +76,24 @@
       "cat": "Innovation"
     },
     {
-      "title": "Opinion: Who gets to say no to genetically modified mosquitoes?",
-      "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/?utm_campaign=rss",
+      "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-08T09:30:00+00:00",
+      "date": "2026-12-09T09:30:00+00:00",
       "cat": "Science"
     },
     {
-      "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
-      "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
+      "title": "House short-term funding bill light on healthcare",
+      "url": "https://www.healthcaredive.com/news/house-short-term-funding-bill-healthcare-provisions/876723/",
       "source": "Healthcare Dive",
-      "date": "2026-12-07T15:44:18+00:00",
+      "date": "2026-12-09T14:44:54+00:00",
       "cat": "Business"
     },
     {
-      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-07T09:30:00+00:00",
+      "title": "- AAMC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm9OTXQ2QVhOYkR0akFkZHdxZnRmNlNDM0x1RHJnQkd5WnYtd1ZBMnFlX0V6cV90blhNZDhsQ1R3Mm55dmxJZ1JKY2NuLXpNZDJLYVkyVDY0N1F4WWNMbGZ2RU9YdmZIQy1Pay1YNGd6dExMeDNVcjJNNVpIYkxocDBtMGlyUmpmTE1DVXBvcDNITEZERnRXa1JQd05nN1lI?oc=5",
+      "source": "AAMC",
+      "date": "2026-12-09T10:37:17+00:00",
       "cat": "Training"
     },
     {
@@ -69,45 +104,10 @@
       "cat": "Policy & ethics"
     },
     {
-      "title": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
-      "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-08T09:30:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "Popular sweeteners may have hidden effects that last for generations",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-08T04:37:14+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "AMA, AAMC up in arms over new accreditation rule",
-      "url": "https://www.healthcaredive.com/news/ama-aamc-up-in-arms-over-new-accreditation-rule/876317/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-08T13:40:25+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Healthcare employers are scrambling to fill these physician jobs",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTV9OM3BaWWpCaXlhc1d2RWxsVEJnSWx5SEhlVG45bHFZMnNRbmg2cHZMN2NKdEdnbERCeUZZc3J2eW1BbXBMZVBjQUt3RFNlVGVHckw0ZGM5Snd1Wl9yMm1oWGRUNlo5RFgyVnJzSTRoVUdoWkxEa252ZThfNkZfRkgzVUJ4V3hwUFJTZ3JnQXFldTR2cFdFV1Vzc25ZOGhuNEdJRE1KNkRHNXdHNG5kQ2MwbTZ3YWdodjZMYg?oc=5",
-      "source": "AMA",
-      "date": "2026-12-08T13:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "What The Democratic Turn in Texas Means for Abortion Access",
-      "url": "https://kffhealthnews.org/elections/texas-abortion-midterms-democratic-sweep-hinojosa-johnson-legislature/",
+      "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
+      "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
       "source": "KFF Health News",
-      "date": "2026-12-08T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-07T14:00:12+00:00",
+      "date": "2026-12-09T10:00:00+00:00",
       "cat": "Innovation"
     }
   ]
