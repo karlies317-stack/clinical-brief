@@ -1,113 +1,113 @@
 {
-  "updated": "2026-12-09T15:04:18.612450+00:00",
+  "updated": "2026-12-10T15:00:11.156060+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-09T09:46:59+00:00",
+      "date": "2026-12-10T13:07:21+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeV9FWU11aGwtN3JqLTExX0c3eUxmS0xnbi1NTTdIZDNfOWRtNjRTd3R2WUNXNkNheW9BRlNDTDhHQllSZnh2NXFXcWItMzRfdzlKdlhwRTJweDJ6UE5nUkZXQzJCQmlL?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQelU1djVDdmlrUmhITnB0RmdQbm1qMWIxY2RhSDBMZzhpM0tSQzAyS0tUSWV1U2hpek84Ymd1bE1uWU1oZEdqNUVVQ3dfbnBMLWRteEFvU0lJLWFYckRfUHVoNGFiVGpWWk94WmU5VXpmTTRzWVhrUVpwaDdSMl8yNXplVng1LWMyWTE1eVY4VXVqX3VNQU5xQkxEWmZMcEt6LXJ3eEtIcDZSTHpzYWk5S1dqX25JUjlKenNZVG1wcEF1MlVJcmVqVjZyRGJrOGNEdDVxb2RJbU1KSEh3eFpwdmExcjRlNW9DT2g5YzFxX2tmMUw5QWQ5bzFHSkZ1ZmJjNW5qd3RMdUhUalRM?oc=5",
       "source": "CMS",
-      "date": "2026-12-08T21:08:13+00:00",
+      "date": "2026-12-09T23:01:34+00:00",
       "cat": "Business"
     },
     {
-      "title": "Navigating problems, phenomena, and theories: the Abstracting-Contextualizing Model of Mentoring for theory Use in Medical Education",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KbjU1dkQ5MWp4cnRGaUs1Wk1NdGcyNGJUa2xiclFPM2FQTXNwX1U4VW5OTGRwN1c4cXJwTl84THJkY29rcHhKVVROTHc5ZmkxR0ZjNDlPcE13eXktUGw2VGVJSWt4UWVKWTFjc2stRUZjNVhIVzc3Yg?oc=5",
-      "source": "Academic Medicine",
-      "date": "2026-12-09T11:20:48+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
-      "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/",
-      "source": "KFF Health News",
-      "date": "2026-12-09T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
-      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-09T09:30:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
-      "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-09T09:30:00+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
-      "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-08T16:12:54+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "How medical student interest in research, teaching changes in UME",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVRzYVA0VGVyRG5jekRTS0hhay1zR28zcnBZaUxnbEt5UDNiUUQxZXpWYVh0X0ZUdS0ySmI4SWFrcU1DTklneWgtc3NiMEM4RGJIRzRiVWtnam05aDU3WEVDN2lPRTc3cFRqT0dFS3p1ZTg5aVRJVVdWZktlRk1JbExya2NZUmFSbXhpYXpQOG50cWxPVzNCV0JtVHFEZ0M2V1J4ZjJuYmNZbHZsNlVsZUtsb21Vb3R5eDJsQ3gxdWw?oc=5",
-      "source": "AMA",
-      "date": "2026-12-07T13:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
-      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-08T01:10:34+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-08T12:30:59+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-09T09:30:00+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "House short-term funding bill light on healthcare",
-      "url": "https://www.healthcaredive.com/news/house-short-term-funding-bill-healthcare-provisions/876723/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-09T14:44:54+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "- AAMC",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm9OTXQ2QVhOYkR0akFkZHdxZnRmNlNDM0x1RHJnQkd5WnYtd1ZBMnFlX0V6cV90blhNZDhsQ1R3Mm55dmxJZ1JKY2NuLXpNZDJLYVkyVDY0N1F4WWNMbGZ2RU9YdmZIQy1Pay1YNGd6dExMeDNVcjJNNVpIYkxocDBtMGlyUmpmTE1DVXBvcDNITEZERnRXa1JQd05nN1lI?oc=5",
+      "title": "AAMC Announces Recipients of 2026 AAMC Award for Advocacy, Collaboration, and Education",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWk9yTG53SU9DZ0RzNmR4TVcxMS1jS3JtNGNEVzZqTlBSc2VLQ3p4cnV4RFNZX05aRWxpT25RWnMyQU5BaXdib2pxRzJMWHBBVVR1YnNvMERIZ3V4dmVHdmZwM2VrUjJCY3JmTEZfcHZqWnhmYjJwb0lnaERlTHNmUk0xOVJkazNld2NKRGI0dUxvczBteHMycjNUMmRfejJJNk1lemV3eVJOaWE1TVYwU3RwbXVFaGdXS1BJ?oc=5",
       "source": "AAMC",
-      "date": "2026-12-09T10:37:17+00:00",
+      "date": "2026-12-10T14:40:27+00:00",
       "cat": "Training"
     },
     {
-      "title": "Getting Health Advice From Influencers? Here’s How You Know Who To Trust",
-      "url": "https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/",
-      "source": "KFF Health News",
-      "date": "2026-12-08T10:00:00+00:00",
+      "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+      "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-09T19:06:21+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
-      "url": "https://kffhealthnews.org/aging/telehealth-telemedicine-older-patients-virtual-care-congress-authorization-new-old-age/",
+      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-10T14:33:40+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+      "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-10T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Big hospitals pull ahead as interoperability scores rise nationwide",
+      "url": "https://www.healthcaredive.com/news/big-hospitals-pull-ahead-as-interoperability-scores-rise-nationwide-onc/876827/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-09T15:58:11+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Why physicians stay: local roots, flexibility and less friction",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHlVMUx4cmJ4ZnF1YUM2cFMtZlNkVXFMdk1mQlFoOUZZNlM5RDNDYzgxdE1vMm8yblJYN212U3dUUFlyRXlESkxJb0hkZmZSN2JkME50VDJHQlJiSDhVeTlET2lSM29YLTlJNXU2a3lmQ2lsYVFmUVBHbzl2NWY3Uzh5Y0M4WmlHdFR3cTBpQkFMUklESm5ZWVQ4M3JBeVl3NFNFTUVMdXE0NzN1cVUwSGIxU2dNblZNSXMtc2JqNVk?oc=5",
+      "source": "AMA",
+      "date": "2026-12-10T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "Listen to the Latest ‘KFF Health News Minute’",
+      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
       "source": "KFF Health News",
-      "date": "2026-12-09T10:00:00+00:00",
+      "date": "2026-12-10T10:00:31+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "How AI could reshape IVF treatments",
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-10T12:46:39+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "The next big weight-loss drug is already raising unexpected safety questions",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-10T04:49:17+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Leapfrog names 187 top hospitals amid grading disputes",
+      "url": "https://www.healthcaredive.com/news/leapfrog-names-187-top-hospitals-amid-grading-disputes/876820/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-09T15:38:55+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Couples Match success: 5 do’s and don’ts for residency applicants",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVS02bGx2b19iNU5iVmw4c2hDWUtvVFJrZTIzQTRUOHdVTnRueFJnSzlId3dEc2FZT3hKSU54Z1RhSThzUFBCX3c4VC1CM2VLbVNDa3N6QTdWV2RVemVTbmQteG1vV213MXV1UkRIMnJndVhNNGtyZWVHSjJsQ3hoaW15S3Q1X1oyeUtFdXhWSU9RNG02Ylh1MlRoT3NtZWhVSWdDbUpGb3pUS2dmZXpHUkxBTURiMjFTYm1FdzBPZw?oc=5",
+      "source": "AMA",
+      "date": "2026-12-09T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
+      "url": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
+      "source": "KFF Health News",
+      "date": "2026-12-10T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-09T19:41:20+00:00",
       "cat": "Innovation"
     }
   ]
