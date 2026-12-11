@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-10T15:00:11.156060+00:00",
+  "updated": "2026-12-11T14:56:51.352206+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-10T13:07:21+00:00",
+      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+      "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-11T11:30:00+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQelU1djVDdmlrUmhITnB0RmdQbm1qMWIxY2RhSDBMZzhpM0tSQzAyS0tUSWV1U2hpek84Ymd1bE1uWU1oZEdqNUVVQ3dfbnBMLWRteEFvU0lJLWFYckRfUHVoNGFiVGpWWk94WmU5VXpmTTRzWVhrUVpwaDdSMl8yNXplVng1LWMyWTE1eVY4VXVqX3VNQU5xQkxEWmZMcEt6LXJ3eEtIcDZSTHpzYWk5S1dqX25JUjlKenNZVG1wcEF1MlVJcmVqVjZyRGJrOGNEdDVxb2RJbU1KSEh3eFpwdmExcjRlNW9DT2g5YzFxX2tmMUw5QWQ5bzFHSkZ1ZmJjNW5qd3RMdUhUalRM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
       "source": "CMS",
-      "date": "2026-12-09T23:01:34+00:00",
+      "date": "2026-12-11T04:41:11+00:00",
       "cat": "Business"
     },
     {
-      "title": "AAMC Announces Recipients of 2026 AAMC Award for Advocacy, Collaboration, and Education",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWk9yTG53SU9DZ0RzNmR4TVcxMS1jS3JtNGNEVzZqTlBSc2VLQ3p4cnV4RFNZX05aRWxpT25RWnMyQU5BaXdib2pxRzJMWHBBVVR1YnNvMERIZ3V4dmVHdmZwM2VrUjJCY3JmTEZfcHZqWnhmYjJwb0lnaERlTHNmUk0xOVJkazNld2NKRGI0dUxvczBteHMycjNUMmRfejJJNk1lemV3eVJOaWE1TVYwU3RwbXVFaGdXS1BJ?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-10T14:40:27+00:00",
+      "title": "Can having a pet really help reduce stress?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWZ6WktVRzlvSV9xWllwS3ZXYXZoNW5QU0JZMGVfaDBvOU5hcVdBTFdnS0tGTk04ajZyM1hYR1NVallDY2FBbGxuOEEzNkV0M0FZLVo3VWU3aHpYc3ZJZ1IxTmR1V3NKZkQ4cXVoWTA5Ynh0dmVHOC1GeXE4V0xRb0l1MWZOejF2MTMyMkdtdjVzclpEYmstSHF1cGNnQQ?oc=5",
+      "source": "AMA",
+      "date": "2026-12-10T21:51:20+00:00",
       "cat": "Training"
     },
     {
@@ -41,10 +41,45 @@
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
-      "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+      "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-10T09:30:00+00:00",
+      "date": "2026-12-10T15:01:32+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
+      "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-10T16:37:12+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Guest Opinions - AAMC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
+      "source": "AAMC",
+      "date": "2026-12-10T15:25:49+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
+      "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
+      "source": "KFF Health News",
+      "date": "2026-12-11T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-11T14:00:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-11T14:53:36+00:00",
       "cat": "Science"
     },
     {
@@ -55,10 +90,10 @@
       "cat": "Business"
     },
     {
-      "title": "Why physicians stay: local roots, flexibility and less friction",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHlVMUx4cmJ4ZnF1YUM2cFMtZlNkVXFMdk1mQlFoOUZZNlM5RDNDYzgxdE1vMm8yblJYN212U3dUUFlyRXlESkxJb0hkZmZSN2JkME50VDJHQlJiSDhVeTlET2lSM29YLTlJNXU2a3lmQ2lsYVFmUVBHbzl2NWY3Uzh5Y0M4WmlHdFR3cTBpQkFMUklESm5ZWVQ4M3JBeVl3NFNFTUVMdXE0NzN1cVUwSGIxU2dNblZNSXMtc2JqNVk?oc=5",
-      "source": "AMA",
-      "date": "2026-12-10T13:00:00+00:00",
+      "title": "AAMC Announces Recipients of 2026 AAMC Award for Advocacy, Collaboration, and Education",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWk9yTG53SU9DZ0RzNmR4TVcxMS1jS3JtNGNEVzZqTlBSc2VLQ3p4cnV4RFNZX05aRWxpT25RWnMyQU5BaXdib2pxRzJMWHBBVVR1YnNvMERIZ3V4dmVHdmZwM2VrUjJCY3JmTEZfcHZqWnhmYjJwb0lnaERlTHNmUk0xOVJkazNld2NKRGI0dUxvczBteHMycjNUMmRfejJJNk1lemV3eVJOaWE1TVYwU3RwbXVFaGdXS1BJ?oc=5",
+      "source": "AAMC",
+      "date": "2026-12-10T14:40:27+00:00",
       "cat": "Training"
     },
     {
@@ -73,41 +108,6 @@
       "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
       "source": "STAT",
       "date": "2026-12-10T12:46:39+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-10T04:49:17+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Leapfrog names 187 top hospitals amid grading disputes",
-      "url": "https://www.healthcaredive.com/news/leapfrog-names-187-top-hospitals-amid-grading-disputes/876820/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-09T15:38:55+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Couples Match success: 5 do’s and don’ts for residency applicants",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVS02bGx2b19iNU5iVmw4c2hDWUtvVFJrZTIzQTRUOHdVTnRueFJnSzlId3dEc2FZT3hKSU54Z1RhSThzUFBCX3c4VC1CM2VLbVNDa3N6QTdWV2RVemVTbmQteG1vV213MXV1UkRIMnJndVhNNGtyZWVHSjJsQ3hoaW15S3Q1X1oyeUtFdXhWSU9RNG02Ylh1MlRoT3NtZWhVSWdDbUpGb3pUS2dmZXpHUkxBTURiMjFTYm1FdzBPZw?oc=5",
-      "source": "AMA",
-      "date": "2026-12-09T13:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
-      "url": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/",
-      "source": "KFF Health News",
-      "date": "2026-12-10T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
-      "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-09T19:41:20+00:00",
       "cat": "Innovation"
     }
   ]
