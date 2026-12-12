@@ -1,22 +1,57 @@
 {
-  "updated": "2026-12-11T14:56:51.352206+00:00",
+  "updated": "2026-12-12T14:36:37.323593+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-      "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-11T11:30:00+00:00",
+      "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-12T13:52:12+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazE3RWNYWVZFd2FxUGh4Zm5wOUJ2WDYyNVFZaG9JbzljdVgzUEc2MXZ3X01OaHhXS2Fqa2Z5NldMMW04NTQ4eER5VUVua3EtNmZpN0VTS1UyNTJvSE5PeVQxMzZvWHZqNmNDbmNqYzAtS2FHU2RUbGhIVS1DY0lMNi11dWFzRUxwcjg4OVdHZk5xdmtVbGIxVDVrZ2NjQ01NSVh0RVA3VHRMUzA?oc=5",
       "source": "CMS",
-      "date": "2026-12-11T04:41:11+00:00",
+      "date": "2026-12-12T03:05:47+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Google AI for Healthcare Professionals Certificate",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWZZVU5xU25lVDJQcjdiSXpaRzJLTmZWYWpJdnhoRFMtTTJ2U1N4ZVhuTmZqYWpJZGsyR01HcGY5aFgtcndmcm01alc5N2U1dlVnYU94WlRhMW5HSjNwMkp5aVJWa1hTSWZISE5uOTdsRFNHU20tRzdxSUozakxOTVpzMkM?oc=5",
+      "source": "AMA",
+      "date": "2026-12-11T17:40:42+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+      "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
+      "source": "KFF Health News",
+      "date": "2026-12-12T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "CFOs report a lack of control over agentic AI-related costs",
+      "url": "https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
+      "source": "MedTech Dive",
+      "date": "2026-12-11T15:03:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-12T12:28:04+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+      "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-11T16:10:23+00:00",
       "cat": "Business"
     },
     {
@@ -24,6 +59,41 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWZ6WktVRzlvSV9xWllwS3ZXYXZoNW5QU0JZMGVfaDBvOU5hcVdBTFdnS0tGTk04ajZyM1hYR1NVallDY2FBbGxuOEEzNkV0M0FZLVo3VWU3aHpYc3ZJZ1IxTmR1V3NKZkQ4cXVoWTA5Ynh0dmVHOC1GeXE4V0xRb0l1MWZOejF2MTMyMkdtdjVzclpEYmstSHF1cGNnQQ?oc=5",
       "source": "AMA",
       "date": "2026-12-10T21:51:20+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-12T02:04:17+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "Stryker wins FDA clearance for intravascular lithotripsy system",
+      "url": "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/",
+      "source": "MedTech Dive",
+      "date": "2026-12-11T16:34:01+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-11T18:36:08+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Fiscal Year 2026 Improper Payments Fact Sheet",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHgxWjAxQW5XSTRCaHhOUWVEUll0SWFENWNGMTNEWkpFby0xLW8xcGMtQXZJNU9EWV9jeldqMmM1VXRrYzRaM2NDY21BenlwVmZCb1J6bjBSSW1qUHpYY3MwdXU1SzNpRUtxR2ZUS05oajdUZDUxSU5JeVhwQ2JEbkFPUjZPSHVLVi11VTRRaw?oc=5",
+      "source": "CMS",
+      "date": "2026-12-11T12:00:00+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Guest Opinions - AAMC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
+      "source": "AAMC",
+      "date": "2026-12-10T15:25:49+00:00",
       "cat": "Training"
     },
     {
@@ -38,76 +108,6 @@
       "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
       "source": "STAT",
       "date": "2026-12-10T14:33:40+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
-      "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-10T15:01:32+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
-      "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-10T16:37:12+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Guest Opinions - AAMC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-10T15:25:49+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
-      "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
-      "source": "KFF Health News",
-      "date": "2026-12-11T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-11T14:00:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Up and down the ladder: The latest comings and goings",
-      "url": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-11T14:53:36+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Big hospitals pull ahead as interoperability scores rise nationwide",
-      "url": "https://www.healthcaredive.com/news/big-hospitals-pull-ahead-as-interoperability-scores-rise-nationwide-onc/876827/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-09T15:58:11+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "AAMC Announces Recipients of 2026 AAMC Award for Advocacy, Collaboration, and Education",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWk9yTG53SU9DZ0RzNmR4TVcxMS1jS3JtNGNEVzZqTlBSc2VLQ3p4cnV4RFNZX05aRWxpT25RWnMyQU5BaXdib2pxRzJMWHBBVVR1YnNvMERIZ3V4dmVHdmZwM2VrUjJCY3JmTEZfcHZqWnhmYjJwb0lnaERlTHNmUk0xOVJkazNld2NKRGI0dUxvczBteHMycjNUMmRfejJJNk1lemV3eVJOaWE1TVYwU3RwbXVFaGdXS1BJ?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-10T14:40:27+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Listen to the Latest ‘KFF Health News Minute’",
-      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-      "source": "KFF Health News",
-      "date": "2026-12-10T10:00:31+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "How AI could reshape IVF treatments",
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-10T12:46:39+00:00",
       "cat": "Innovation"
     }
   ]
