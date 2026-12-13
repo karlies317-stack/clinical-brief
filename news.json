@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-12T14:36:37.323593+00:00",
+  "updated": "2026-12-13T14:34:00.633813+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-12T13:52:12+00:00",
+      "date": "2026-12-13T13:25:51+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazE3RWNYWVZFd2FxUGh4Zm5wOUJ2WDYyNVFZaG9JbzljdVgzUEc2MXZ3X01OaHhXS2Fqa2Z5NldMMW04NTQ4eER5VUVua3EtNmZpN0VTS1UyNTJvSE5PeVQxMzZvWHZqNmNDbmNqYzAtS2FHU2RUbGhIVS1DY0lMNi11dWFzRUxwcjg4OVdHZk5xdmtVbGIxVDVrZ2NjQ01NSVh0RVA3VHRMUzA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSmJESUZEX3dMR3ZHQmxWcVBZSWlhT1V3WW9TbzdSY1FRSWNGemk2enNKWmpDUjVCTFh6SmxWUkdkeVQ5TGQxV1ZodEN3aWZlQmUzYUpzWjdhSDkwRnk2SFZVXzdkMWtBczN1U2F1SWZjSGJEdE5kQUlWUjE5R3JIVC1MTFB2ajJHS0NhWDJSaWp1eWJJdDVSaXRoUy1iNnlyeHFvOXFxSmpkQW1YbWo5STVYZC0xVWZrQ1RhU2JSMVRUWjFLYk11WDFKN2lIRDlCVEEySmt1TVNPbWdYbXNPLVFJWDZqc2pWSF9tdDllVGlnaXFNZXVFX2lxODFkdw?oc=5",
       "source": "CMS",
-      "date": "2026-12-12T03:05:47+00:00",
+      "date": "2026-12-13T01:26:17+00:00",
       "cat": "Business"
     },
     {
@@ -41,10 +41,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-12T12:28:04+00:00",
+      "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-13T12:00:00+00:00",
       "cat": "Science"
     },
     {
@@ -55,10 +55,10 @@
       "cat": "Business"
     },
     {
-      "title": "Can having a pet really help reduce stress?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWZ6WktVRzlvSV9xWllwS3ZXYXZoNW5QU0JZMGVfaDBvOU5hcVdBTFdnS0tGTk04ajZyM1hYR1NVallDY2FBbGxuOEEzNkV0M0FZLVo3VWU3aHpYc3ZJZ1IxTmR1V3NKZkQ4cXVoWTA5Ynh0dmVHOC1GeXE4V0xRb0l1MWZOejF2MTMyMkdtdjVzclpEYmstSHF1cGNnQQ?oc=5",
+      "title": "Join the AMA Digital Health & AI Expert Network",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa1NqQlNTaTNtZ05PT0J1R0pfdlJqRERwU0luV29kUmVxZ29xLXc3RUFQanVwSXRGeFhkSTNhdjB1b2puc0l1dk1KZXpGTEdxNDczb2M3SEcxM1dtdjRxMk9jOG5QQnQ0OXdUUTZGaThBMWMwOWNMcjVBVDIxWVBsLVJZRzdkSnJ2a18ybVpjblVkWlQ5ZWhIN1lSVFoxLUp1bWxj?oc=5",
       "source": "AMA",
-      "date": "2026-12-10T21:51:20+00:00",
+      "date": "2026-12-10T21:00:00+00:00",
       "cat": "Training"
     },
     {
@@ -76,10 +76,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
-      "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-11T18:36:08+00:00",
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-13T02:00:44+00:00",
       "cat": "Science"
     },
     {
@@ -90,10 +90,10 @@
       "cat": "Business"
     },
     {
-      "title": "Guest Opinions - AAMC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-10T15:25:49+00:00",
+      "title": "Measles Prevention and Response: Effective Physician-Public Health Collaborations",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZU5haHEzNzJDTHNSa3hiTkNlX3BCaXFLeTlSX0I3ekl5Y0NlbGpGTmNlUGVmYnM1NGo3WFBSSjlQbElpS2VjSUZ5UFk1ekl2N0Q3UXZwTEdXNGFYQmc3ejVYaDlUbEZvc3B4Y1ljRkVMNFRKYzNpMHVDekZrV3ZwajU0cmg0SmtPYkNJWHMwVGp4dVBzTWU5amZnVnFsUzBHeFc0SHJKV2JQSl9IQTRFMlBvNTYwdXg3bDE3UlhBQk0?oc=5",
+      "source": "AMA",
+      "date": "2026-12-10T17:26:59+00:00",
       "cat": "Training"
     },
     {
