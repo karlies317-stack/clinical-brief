@@ -1,37 +1,106 @@
 {
-  "updated": "2026-12-14T15:08:19.518241+00:00",
+  "updated": "2026-12-15T15:00:23.527395+00:00",
   "mode": "live",
   "failed": [
-    "NIH",
-    "ScienceDaily"
+    "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: Capricor Therapeutics replaces CEO following FDA rejection",
-      "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss",
+      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-14T15:01:46+00:00",
+      "date": "2026-12-15T09:30:00+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcXo0N0VOTk00MFNhMjRyRnNJVUp1WVFYSXBhY2NWVHRNU2I3NTVhTzlKMlR2Tzg1WGl3VjVwLTZfZXRRRV93eWtjcnI1QksybTF1dFZBMi1nc0ZaQVp6cHBXTlZuZFFjdEZvZWxDWlBwZlVYQkh3M282MVNjVm9EemZndGtQSEVKRnJTTS0wX0RYWVlrdWdOQXpOZkh4S25UMEVQSmJBX2pla2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS2VLQmlfdFlzclFQa2xiVHdyV254WjJPb3VCMGp4dmNBN1dtSmtyLUJRbjBqcVVTMDY4RmMzOTF1Qlk5WE5pQ3RVMnVfeXpKdDNnaXVUamhfNmtJRnpZcURIeFpXa3oyXzZSUzhnQ09vaUVULVJKZDFQQU9LTTREdEJuZjFETTVjb1oxQ1FlbFZOandwWFlwMGRuTlNLTG9MRDNFU1UwWW1yN2ItV0lfRHpuWEx3UzlfeldtMVlMVWJwTzhTOGZDMmZKVmdmZW5UaHVRbzI5em9zUTJwNDktYVJRaFZOblJMZmYtUUoxc2k4Nnd1X2l2Rw?oc=5",
       "source": "CMS",
-      "date": "2026-12-14T11:04:09+00:00",
+      "date": "2026-12-15T13:37:57+00:00",
       "cat": "Business"
     },
     {
       "title": "Before dedicated: 6 USMLE Step 1 study tips for medical students",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkhRWGRHeHdHWE0wVXNCRDN6Z2dEa1BXeWlkYUFoUUhRTjVIUHBFVWxidWJJNGhNX1dycGFqVXZYTjUwdkZ6ME1mSjhkOUd6M0pLMFJfMXlZVmppYThpNGcwYjZlSlhVb2h6bUlCT1NvSFo3NEl3UThGcXk2T0RkcVhpZ3ZQNWU5NkJXa2RrYWt3TDBNdWwyM1J2OVIwV19qR2dTdGFBV1l1bndZQWtlaG1YMGszNm9i?oc=5",
       "source": "AMA",
-      "date": "2026-12-14T13:00:00+00:00",
+      "date": "2026-12-14T14:33:54+00:00",
       "cat": "Training"
     },
     {
-      "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
-      "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
+      "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
+      "url": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/",
       "source": "KFF Health News",
-      "date": "2026-12-14T10:00:00+00:00",
+      "date": "2026-12-15T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: The top earning health tech CEOs",
+      "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-15T14:53:45+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
+      "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-14T21:20:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Oura closes acquisition of Counsel Health",
+      "url": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-14T16:34:40+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Opinion: Medical school should split into physician and surgery tracks",
+      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-15T09:30:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-15T08:59:50+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-15T13:24:02+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+      "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-15T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
+      "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-14T15:03:17+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "How healthcare’s use of locum tenens physicians is changing",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmt3QW1JQXNmc3h0bVllZ0tlV1VGV3gyUm5HaEE4MzN0YVVPLUhFb3p6U3RWVmlsS0FISFNPei1kRUpWN2JVeXZqOE84enR6aUxBSmFtazhsQ1hrUzlMeHlpSzNoQ3B4T1o2ODhmUHRKRnlRMHBBTHhscklEV2hnVzQ4anpRR1RCb0phTzlPZHRfclpBcmhCOWVUdmk0MW5uSGZOZTF4Yk9oU1NMUlVJX3VZNURGSXo0?oc=5",
+      "source": "AMA",
+      "date": "2026-12-15T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
+      "url": "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/",
+      "source": "KFF Health News",
+      "date": "2026-12-15T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
@@ -39,76 +108,6 @@
       "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
       "source": "STAT",
       "date": "2026-12-14T09:30:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-14T14:28:32+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
-      "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-11T16:10:23+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Guest Opinions - AAMC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-14T14:14:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
-      "url": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
-      "source": "KFF Health News",
-      "date": "2026-12-14T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "Scaling AI in patient communications without rebuilding security each time",
-      "url": "https://www.healthcaredive.com/spons/scaling-ai-in-patient-communications-without-rebuilding-security-each-time/876501/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-14T10:00:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
-      "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-14T13:37:51+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Fiscal Year 2026 Improper Payments Fact Sheet",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHgxWjAxQW5XSTRCaHhOUWVEUll0SWFENWNGMTNEWkpFby0xLW8xcGMtQXZJNU9EWV9jeldqMmM1VXRrYzRaM2NDY21BenlwVmZCb1J6bjBSSW1qUHpYY3MwdXU1SzNpRUtxR2ZUS05oajdUZDUxSU5JeVhwQ2JEbkFPUjZPSHVLVi11VTRRaw?oc=5",
-      "source": "CMS",
-      "date": "2026-12-11T12:00:00+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Google AI for Healthcare Professionals Certificate",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWZZVU5xU25lVDJQcjdiSXpaRzJLTmZWYWpJdnhoRFMtTTJ2U1N4ZVhuTmZqYWpJZGsyR01HcGY5aFgtcndmcm01alc5N2U1dlVnYU94WlRhMW5HSjNwMkp5aVJWa1hTSWZISE5uOTdsRFNHU20tRzdxSUozakxOTVpzMkM?oc=5",
-      "source": "AMA",
-      "date": "2026-12-11T17:40:42+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
-      "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
-      "source": "KFF Health News",
-      "date": "2026-12-12T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "CFOs report a lack of control over agentic AI-related costs",
-      "url": "https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
-      "source": "MedTech Dive",
-      "date": "2026-12-11T15:03:00+00:00",
       "cat": "Innovation"
     }
   ]
