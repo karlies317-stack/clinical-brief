@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T15:00:23.527395+00:00",
+  "updated": "2026-12-16T14:06:55.393533+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "title": "STAT+: Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+      "url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-15T09:30:00+00:00",
+      "date": "2026-12-15T16:27:47+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS2VLQmlfdFlzclFQa2xiVHdyV254WjJPb3VCMGp4dmNBN1dtSmtyLUJRbjBqcVVTMDY4RmMzOTF1Qlk5WE5pQ3RVMnVfeXpKdDNnaXVUamhfNmtJRnpZcURIeFpXa3oyXzZSUzhnQ09vaUVULVJKZDFQQU9LTTREdEJuZjFETTVjb1oxQ1FlbFZOandwWFlwMGRuTlNLTG9MRDNFU1UwWW1yN2ItV0lfRHpuWEx3UzlfeldtMVlMVWJwTzhTOGZDMmZKVmdmZW5UaHVRbzI5em9zUTJwNDktYVJRaFZOblJMZmYtUUoxc2k4Nnd1X2l2Rw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQS2hVNzd0bWl1SGkxZUZyZmJBemczWng5amJMejhBNmI3dXpDUzZzQWMxTVFWVXAxcDM2bmhRdFQxSGRJdmdFeVBnNlUxWjl4UXlUdDVvc1JOMVowaW92UkJDTTlUci1L?oc=5",
       "source": "CMS",
-      "date": "2026-12-15T13:37:57+00:00",
+      "date": "2026-12-16T11:03:54+00:00",
       "cat": "Business"
     },
     {
@@ -27,31 +27,66 @@
       "cat": "Training"
     },
     {
-      "title": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
-      "url": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/",
-      "source": "KFF Health News",
-      "date": "2026-12-15T10:00:00+00:00",
+      "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-16T14:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "STAT+: The top earning health tech CEOs",
-      "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
+      "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-15T14:53:45+00:00",
+      "date": "2026-12-16T09:30:00+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
-      "url": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-14T21:20:00+00:00",
+      "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-16T11:50:03+00:00",
       "cat": "Science"
     },
     {
-      "title": "Oura closes acquisition of Counsel Health",
-      "url": "https://www.healthcaredive.com/news/oura-closes-acquisition-of-counsel-health/877244/",
+      "title": "Cencora completes acquisition of EyeSouth for $900M",
+      "url": "https://www.healthcaredive.com/news/cencora-completes-acquisition-of-eyesouth-for-900m/877365/",
       "source": "Healthcare Dive",
-      "date": "2026-12-14T16:34:40+00:00",
+      "date": "2026-12-15T15:43:28+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "AMA establishes core elements for healthcare AI regulatory sandboxes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXRrbzlHb3diVFgyT3ltSlNxT2JuWHVvYUdfOEd6d3owLU5nZzdCdk13c1hUTVZzbHlqNjhJek1xeVBtaVI2UWVVT3ZqS2lNYWhBRGlmZ19nRXE4VTE0MlQ2WWRGQURDLUlQMktzUE9PV0RfQl9kUlE0bmdtT25ibnMzVGNmZUh2RHhCQ2E5d2x4YV9EOEhzNHFvclpmNTFwaGdMU1NsTFozcDI3ZWQxcXNhaXlfY1I4dHhmdFR3?oc=5",
+      "source": "AMA",
+      "date": "2026-12-15T10:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+      "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+      "source": "KFF Health News",
+      "date": "2026-12-16T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+      "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-15T15:48:52+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-15T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "31 states opt to push back Medicaid work requirements: KFF",
+      "url": "https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-15T15:38:47+00:00",
       "cat": "Business"
     },
     {
@@ -62,52 +97,17 @@
       "cat": "Training"
     },
     {
-      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
-      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+      "title": "Congress bans disability discrimination in organ transplants",
+      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-15T08:59:50+00:00",
+      "date": "2026-12-15T15:24:11+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-15T13:24:02+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-      "url": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
+      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-15T09:30:00+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "MedPAC to recommend inflation-based doctor pay, 1% hospital boost for 2028",
-      "url": "https://www.healthcaredive.com/news/medpac-advances-doctor-hospital-pay-recommendations/877210/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-14T15:03:17+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "How healthcare’s use of locum tenens physicians is changing",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmt3QW1JQXNmc3h0bVllZ0tlV1VGV3gyUm5HaEE4MzN0YVVPLUhFb3p6U3RWVmlsS0FISFNPei1kRUpWN2JVeXZqOE84enR6aUxBSmFtazhsQ1hrUzlMeHlpSzNoQ3B4T1o2ODhmUHRKRnlRMHBBTHhscklEV2hnVzQ4anpRR1RCb0phTzlPZHRfclpBcmhCOWVUdmk0MW5uSGZOZTF4Yk9oU1NMUlVJX3VZNURGSXo0?oc=5",
-      "source": "AMA",
-      "date": "2026-12-15T13:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won’t Be Easy.",
-      "url": "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/",
-      "source": "KFF Health News",
-      "date": "2026-12-15T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-14T09:30:00+00:00",
+      "date": "2026-12-16T12:00:00+00:00",
       "cat": "Innovation"
     }
   ]
