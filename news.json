@@ -1,10 +1,80 @@
 {
-  "updated": "2026-12-17T14:07:16.284007+00:00",
+  "updated": "2026-12-18T14:00:20.892185+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
+    {
+      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-18T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNczhNMjdjQ0hnVVlBSnNXY01JS1RQeG1iWWxHaGJzVEMyaWVYdGdjX1RDU0EzNWxnYk8zVDZtUnJ3MUx6NEM3bmU3ZXJBbzh6OW5GV0FFUVhRVFhKSHZ5c05TZVhFblNuY2daRHN2VURjYl9yQ0lBbjlDaGZKeFlySlJJNXB2U214YUgweHMxaEFlaDJmbUJ6WGsxMVVXWDFjQkoycEp5cFZNYnpuSGNtVjRJb205UW1Oc1I3aWN6ZmtHSElrUDcyMzh5cVRieWU3b0xBc3Bqdw?oc=5",
+      "source": "CMS",
+      "date": "2026-12-17T12:00:00+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "How to get great letters of recommendation for fellowship",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVERjVTYwcl9yamN5V0ptVFpoYkxUNHE2aW5LSzBwNWFfU2FiMUIzWFA0ejNGMFhHRS1zaEE5NExiSWljYzVkdmJXYnZpRjlMclVEb3dtWF8tM3QzdWhXT3JDdDdOOEZHeXlsV3E5QlZ5R1pwVGVWSUFqZG02cVBFeTFlcE5UdjVqakdqcWN4em5FemNHaW9Vc2ZqZ3JwdkpPbjF1VUhkRlNnaWVqTlZn?oc=5",
+      "source": "AMA",
+      "date": "2026-12-17T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
+      "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+      "source": "KFF Health News",
+      "date": "2026-12-18T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+      "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+      "source": "KFF Health News",
+      "date": "2026-12-18T10:00:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-18T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS0Q0TXhjYnpNYjN6bmtJNUJCRS12ZTJfZzFEU1RaTE11eXRGOEpFZ2VSbHFiUWZEdnFNNkRZNGtnMUkybmpuQ1RPbUJISUNsbUpfbURvVmVpYkpBYjJJalBiNEJxUWJZYmF2Zi0xWUJQR2w1Uk1TWDFDUGFhRURqaFR5NjhOMEo5ZjNGQUZzLV9na2dMd0ZDbnV2UFM0TFlzLUlPRUd2dHJGWHRFZ0YtREVKUTFnM0dtYkRNOUEtLWtSRmdLcF9IckFn?oc=5",
+      "source": "CMS",
+      "date": "2026-12-18T04:17:17+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "AMA Ed Hub is online learning from the AMA and other trusted sources – all in one place.",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9rWllyVENqMXpicjY1cE5ieU5xUjFTSEFTekc2aXhNUUhzb3ZfUFU4dy00d1VEQ0FQcFJ5Ri1tbGU?oc=5",
+      "source": "AMA",
+      "date": "2026-12-18T09:26:09+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "On Democrats’ To-Do List: Turn Promises Into Health Policy",
+      "url": "https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/",
+      "source": "KFF Health News",
+      "date": "2026-12-18T10:00:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-18T12:53:19+00:00",
+      "cat": "Innovation"
+    },
     {
       "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
       "url": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
@@ -13,101 +83,31 @@
       "cat": "Science"
     },
     {
-      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTkgwbnd1Yl9reEFMNEh1U1FIOGl6TG9odXQyWE1rYkdzSnUyaldQYU82UkItRE5jZjIwdDFMU3Vlb2M1QTdpUF9OUE1lakJJZUt2T3piMzJEc0NQclBuckttWERSMTROdlRzd1FsQ1Z2UHBwTG5zVXBOTERPbmlHeFlVUTZYcjNvUWJ4RUw2WFNtWTRBUU5iNFdQT2RVRnJjTnlYU1JCODBHWG1RbmR2eUdCajFkNlQ3NXM2QVlBNjdhUnI3QzRfVzlxU0pLNVZrMHFKdHVtblM0enEtaXQ5dXNzY1BYXzBhUzJNT3QzWFhCd2l6WDIxMUlOaERrd3dKd0ZFVnhDOA?oc=5",
-      "source": "CMS",
-      "date": "2026-12-17T02:26:12+00:00",
+      "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+      "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-17T16:32:23+00:00",
       "cat": "Business"
     },
     {
-      "title": "Light as medicine? Nobel Prize-winning technology paves way for new class of treatments",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXMyOUtQTk94cy1PdVVRaGRnV3pOeVJZTmYyamN2dnJBNlN2MkFVYzJwLTR6cTRQWlV3cmxYdDYwVTE3MnIzbmpaY0JPWC0zZjRhV21XRU1mSk9SU1BhOWc0b0h2SF90YllreUgxNW1KOGNMbWRFaXF6MzZKX3M0SWYwVG40aTZRdktQT0ZFMTg2Mm1aM3JoejVzS1IzWEpYaE45UQ?oc=5",
+      "title": "- AAMC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm9OTXQ2QVhOYkR0akFkZHdxZnRmNlNDM0x1RHJnQkd5WnYtd1ZBMnFlX0V6cV90blhNZDhsQ1R3Mm55dmxJZ1JKY2NuLXpNZDJLYVkyVDY0N1F4WWNMbGZ2RU9YdmZIQy1Pay1YNGd6dExMeDNVcjJNNVpIYkxocDBtMGlyUmpmTE1DVXBvcDNITEZERnRXa1JQd05nN1lI?oc=5",
       "source": "AAMC",
-      "date": "2026-12-16T14:45:53+00:00",
+      "date": "2026-12-18T08:42:22+00:00",
       "cat": "Training"
     },
     {
-      "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-16T14:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-      "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-17T09:30:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-16T17:07:32+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Tampa General takes another legal swing at Eli Lilly’s 340B conditions",
-      "url": "https://www.healthcaredive.com/news/tampa-general-eli-lilly-340b-lawsuit/886049/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-16T16:39:20+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Catch up with the most influential people in healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjJ4b21WZE9CZGdobzRqTXpteDlYSktZeFJ2UjJWYUFBeDd4RTllY3VUdXZ3MTRneUJ6cGdjM2RHeTNpeTk2bVVtNFRzV1VSdl9EWEhHYlNwell3OUJJb1JXYmd2WC10TXBmc1o0YmdEcDAtc1FrYjZGN1otZ0tuenVDTFNRTkRfSFE?oc=5",
-      "source": "AMA",
-      "date": "2026-12-17T13:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Listen to the Latest ‘KFF Health News Minute’",
-      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+      "title": "Immigrant Families Fear Seeking Medical Care, Creating a Children’s Health Crisis",
+      "url": "https://kffhealthnews.org/race-and-health/immigrant-parent-fears-avoiding-medical-care-for-kids-children-ice-detentions/",
       "source": "KFF Health News",
-      "date": "2026-12-17T10:01:06+00:00",
+      "date": "2026-12-18T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Medicare AI prior authorization model shows early success, CMS says",
-      "url": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-16T16:07:08+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-      "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-16T14:40:48+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "Part A and B premiums and deductibles - CMS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUx4YzQ4MTBSSURJR0pDUWs0ZDNnTmdQSlhnREF2Ujh4bEpWZ3VuTzhTR0VpSjdkaG16eWdVYnRoaDlXc0hEUThNSEhhcGpSb0tzZFFqaGZ6bl9DZlVqSml5ZDU1QjJRX2xHZUJnbXBZeXZhR2xZMTYteHl2TkNsZ0MwblNtc3V6LVFxTzBMT2FmbEhYMGl1eUoxQjJjYjJxYnZacFp6eHBveXUzSV91RQ?oc=5",
-      "source": "CMS",
-      "date": "2026-12-17T01:56:05+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Five more minutes⋆",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmY3T3UzVC03dkxtSDRIRHIyOEVwNVZnc1RmbmRTOUZhMDd5VWNJeHZFYWtndmlKRkVkX2hPM0tzcUR0N2dnaHd5UWVjQ0E1bW1uWGE3empBcy04X3hBY1JyNlFwSV9TQk5sUEN6ZER4UXh4SGVWdHJlNW5IZTdTUkw2Skw?oc=5",
-      "source": "Academic Medicine",
-      "date": "2026-12-17T06:39:56+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
-      "url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
-      "source": "KFF Health News",
-      "date": "2026-12-17T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "STAT+: Epic’s lobbying over AI laws in it’s home state",
-      "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-17T13:59:57+00:00",
+      "date": "2026-12-18T09:30:00+00:00",
       "cat": "Innovation"
     }
   ]
