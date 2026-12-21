@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-20T14:00:13.010583+00:00",
+  "updated": "2026-12-21T14:13:47.096971+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
-      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+      "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-18T17:21:39+00:00",
+      "date": "2026-12-20T19:56:40+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3dpWGdNdFpuODh5dzJKVTZ1UHo1aV9hZ3ROQlVadXlfeW4xMUpGS1RWMU1kSE4wZkZmeUpHWi1tX3ZKSnFQaHBPQjFsUjVWWDdBQWJVWUlhbHBuN2M3N1NmbzNzY0tfXzVrM3MtOEZSdnJnaGRhUGlVV3hhN2dBcFVnWEJNLTFSMWdRTkRfQmJKZkktX1pCd3pUdF9OenJpMzhwMVJBQUMtN3hvZkZvc293T052dlhQUm1qTWs3eGQyN2RaVTdJeF9iLVdudlZINWpnNTNySWI4bnRwOUV3SWRBa0ZXb0pXQjdTWVE5X3Bya0V5S1N4U2FwdU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1E0LWV4Vzk5c1lwQWpGblVDTnJhYTFkazdtd3hxRVpHbWJCdVJYcTNfQ3loaEhvTWU5NlF4N01KR1FYSnoyRmQ1YUE1QzVidVUySnpTck9qcVp1ZzFTX0RPNXdEWFVzbFBVQ2x2dl9mTUVwazVGa2phZUttOUVGMFR1bzBidVNNYjRjZWluUVhrRG02cmx1aG52WTYyRmN3SWxRcU9HR1FYN0k4ZngtNjU2bzZsTE5acjAzbGpMNW5rWjc1V2pYeTlWYTAyNkRjbnBpZDBydnRCazFDUGxHUXJsLWdtQnFwSGdVdQ?oc=5",
       "source": "CMS",
-      "date": "2026-12-19T14:11:07+00:00",
+      "date": "2026-12-20T22:50:32+00:00",
       "cat": "Business"
     },
     {
-      "title": "H-255.964 Financial Burdens and Exam Fees for International Med",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOHlaY3ktQVNxV19jY3ZlbHIydl9sNUpSRmU1UThCOW9lY1NBc2Ezb09OTXlIWUhFeEFZTExJOERvYmFOanByYTR1a1hHX3RSaVpaMDNhQmZjZ0xxT2szNU1ZakQ0QWxPZW5CbDAyQzd5QUpKTXNGLXlEVGJLQUVQMlNVbV9UWkpvbm5hWnRwS2d5Ql9TT1JFOFlMT2ZMT0t3WVVJ?oc=5",
-      "source": "AMA",
-      "date": "2026-12-20T10:53:33+00:00",
+      "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-21T09:30:00+00:00",
       "cat": "Training"
     },
     {
-      "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
-      "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+      "title": "Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine",
+      "url": "https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/",
       "source": "KFF Health News",
-      "date": "2026-12-18T10:00:00+00:00",
+      "date": "2026-12-21T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
-      "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
-      "source": "KFF Health News",
-      "date": "2026-12-18T10:00:00+00:00",
+      "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+      "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-21T09:30:00+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTzVjOUhBTjVjelVxOHhPLUt3NEhVUkRwOFo4N0JQSU5ZbGh3RlpoWEQzVXlDLXNjX3psQjVDZ0FNTUs5SHM4Y2FEaUxEdy1RSExheEJMOFBVcHh5Qk9TcW9sT09LcW9tUlpWTDFjS0pZVGNObi1mSFNzVWpobno3cDloaUE5N0FJT05wZUZhZjc3ZWZpRlZPaUxxWDhMQkZLdGhKVmlZVmRma1Y3aDRyMVlQLWxzNW01ZHlaeUVzb2s5bnVESG1ZRGhpdGduLVB1OG9nRkhTSXNMMmtJN1VLcTYtU1NBdw?oc=5",
-      "source": "FDA",
-      "date": "2026-12-18T16:00:00+00:00",
+      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-21T12:46:52+00:00",
       "cat": "Science"
     },
     {
@@ -55,31 +55,31 @@
       "cat": "Business"
     },
     {
-      "title": "CME Medical Ethics Course List from AMA Journal of Ethics",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObExEcmdXZG9NRXR2OU1jd25senEyWWlTMm1DQXc2R3FEUEFpRGVuWlFDNHgyWm45NW5nbGNLMlRWcE1MVjRyQk55TkI2ZnBIVWpHZU1MeXFublNobFduXzhjSFlmQllyV3RxQzV0UWZ3akNXTEFYdlRBTVlBckItQnhDd09td2Z6U1JLVXhLb1NtT3lySWZFZFp1YXZETUd1cHhsOXJxS01XejMzdUY4c3JkaEFxdVZady1RVWotdXAwSDhHNE5VdmNHYk5kVUhQdG0tVA?oc=5",
+      "title": "Funding for Teaching Health Center Graduate Medical Education Program D-305.955",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSEV2LUR1eGV3WEU2ajAya0UtWGhoU3RvR19JTktVQ1EyeG9fTkdqYUc3SFdORDlEZEF2bTJUYmpINXN1U1pJZmk2WGR5X1FjUy1oRjBUdzI4el9HQTdvMFNESzVfc1N4T29MMnFFNkxpRlhabDcyZVV1SDdYMERUdF9LV0dhWWJ4LW1Jei1GeTF3dkxsTld6WjAwV3RiMEFFc0tweTVOWVphZ05Ga053SWUwcmFaV2dIZDN2cTVGdjN3b2s4c1BRTG04czVrQmFLblVtaGVYcVB2SUpqQ0lGaGZROERMZ1REUkZ1SVhlb2lvMkNjYkFMOURwZFFUcTgzeE1VWHhpWWpicWxhXy1zTmszR0hmWnVJSHEtdXlpaUNxWVRW?oc=5",
       "source": "AMA",
-      "date": "2026-12-19T15:59:30+00:00",
+      "date": "2026-12-21T06:41:21+00:00",
       "cat": "Training"
     },
     {
-      "title": "Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts",
-      "url": "https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/",
+      "title": "Gun Violence Is ‘Expensive Epidemic’ for Florida Hospitals Beset by New Financial Threats",
+      "url": "https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/",
       "source": "KFF Health News",
-      "date": "2026-12-19T10:00:00+00:00",
+      "date": "2026-12-21T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-18T12:53:19+00:00",
+      "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-21T09:30:00+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-18T09:30:00+00:00",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-21T12:23:15+00:00",
       "cat": "Science"
     },
     {
@@ -90,24 +90,24 @@
       "cat": "Business"
     },
     {
-      "title": "Opinion: What do students gain from the first two years of medical school?",
-      "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-19T12:00:00+00:00",
+      "title": "H-310.898 Increasing Education on Physician-Led Care and Advoca",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTFWQk5aakNJTjlpdzdqMHQ3dzRWTnFSZzdzRzgwMnNTbFBwWXRzZXhNcW5Ud2xQRjFjUjViMjlrMGJkbVlqQy10QWprcUdadDg3UjlabGVXamphRVNuRlpkOWprQUlLU1p4ZlZaRVBieGZncjl0T1lITjZpdFdXckJLYmZ4eDRhX3VnUEYzQzktcFFwOUJhc3l1azBuc1hWc3M4?oc=5",
+      "source": "AMA",
+      "date": "2026-12-21T12:13:13+00:00",
       "cat": "Training"
     },
     {
-      "title": "On Democrats’ To-Do List: Turn Promises Into Health Policy",
-      "url": "https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/",
+      "title": "Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived.",
+      "url": "https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/",
       "source": "KFF Health News",
-      "date": "2026-12-18T10:00:00+00:00",
+      "date": "2026-12-21T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-18T09:30:00+00:00",
+      "title": "AI can predict your risk of death from just one photo of your face",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-19T14:42:02+00:00",
       "cat": "Innovation"
     }
   ]
