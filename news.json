@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-22T14:12:46.467304+00:00",
+  "updated": "2026-12-23T14:10:51.095577+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-      "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-22T14:06:02+00:00",
+      "date": "2026-12-22T15:52:19+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNXzE5aFVoQlVyU3VGZEtFU2ZvMHZ4UGpyWml4UEROY2VnbEF3TzdNcTJTVVpjam4zRzE2OVZxdG9CUTA3NkJPcWRHSi1LRGJteko4bXpBMklNNmhXZWpoak1yS2g0SGp4dWhHYktWQjgtcXFlSUk4ZVZqWjUxbWNQTWFwQ3NuQ042dGlSTFZTR3ZZaDdVb01ZdlVHYmo5RFdnb1F4RGNVZnczQVlQVUFWM0xPRld3emxyY096OUVFN2pzWDJmMDB5eHBqczdCZlZOMlZ1aW42ZXE1a3duSW1xcGdjQjJhYXEtY3NkMFJtVQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVBRblVHV2xRdVJiQ2RCVjVlTkJiSEI5TEY5ckpMV3o4MlNVLXJEOGlPMUp0ZmJkYTBpMkJwSWVVY2lYS0didjdNaDlQaTdjT2w5Z2NpamZ5VENnRHBJX0p2REpFRGJOaEZWMXc5ZXpHeVJoblFsUnFwS1FaLS1Ra1NqS01lS3FuUWdzU3dIelZ1MGlMVkM2VEs5Z0tsb3B4SzlyVG5sZlI1MFpwTjFKbEYwRng0bTlqQ2ZoVDdJUGN6a08yZi1qaQ?oc=5",
       "source": "CMS",
-      "date": "2026-12-22T01:17:38+00:00",
+      "date": "2026-12-23T08:09:57+00:00",
       "cat": "Business"
     },
     {
-      "title": "Medical student LLM use: The benefits, risks and opportunities",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFNQZEl2MTBuQ1czVUdpa2MtYjMza0JObTFLSGVGZ242eU9CS0dqWHozLXdibmh0amJnOFZBX0NwbmdfQktyb05yT2hNSmhCOTRVeGJUeklWalFPVW45XzRkN19VRDBfQ3RjeG5VR2Z4RXZDLUtWVTBaMDZkQnFNR3VjZ29IMTFaUFQ3ZnZqYUNqVC1vSkkwdmgzQ19yMjZUb2FGTmUwWVRfTVdfQWhiU3RWUjBVTm5OXzM3ZUx3?oc=5",
+      "title": "What kind of signing bonus might you get out of physician residency?",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0l6anlrX0k5eExDMkRoZzluaGxScTZBZ2g3eC1ic3VXODVaeXFhUHhseW4ybm44SS1XZnVCLUtlNEYxWW5ROWtuMGNMVWpkS1VCV2lORWJERDZYQU8tVnBRU3hEUTRhc3J0dndsd09xRmw0QlJTVUhQeTZnWG1XUFpyaW43MnJkYU1GbWJBNXh1UmlRQjhNeHJ1X294azUwajY1Y3pfUUxPWnRDd0JnMV9fc1pIWmo2LWZaUFU4Q3Q2QQ?oc=5",
       "source": "AMA",
-      "date": "2026-12-21T14:49:42+00:00",
+      "date": "2026-12-22T14:18:02+00:00",
       "cat": "Training"
     },
     {
@@ -34,6 +34,41 @@
       "cat": "Policy & ethics"
     },
     {
+      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-23T09:30:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-22T15:46:59+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
+      "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-22T15:50:26+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Not all headaches are the same. Here's what to know",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalZVcHRfTnExMUllc3FwckFKNjZKS3BVS2hGSXdvME5SWDBtTnNIQndJS092SHU3a05ESFdWTFFzX09ZYUZBbzQ0X09RaW9hQ0cwbUFNVWprZlNPUVU2djdfNDVNNlZuMjY1aWdMdU5vYjVfdDRzQmpuYi1XYlFSTmZOMHRTc3ppSlBDal9Ec0Q1NmxSSU9xVzBraTFhbEtFcFpR?oc=5",
+      "source": "AMA",
+      "date": "2026-12-22T17:58:34+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "Listen to the Latest ‘KFF Health News Minute’",
+      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+      "source": "KFF Health News",
+      "date": "2026-12-23T10:01:06+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
       "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
       "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
       "source": "STAT",
@@ -41,31 +76,31 @@
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+      "title": "Deaths caused by infectious diseases are falling, study reports",
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-22T12:20:56+00:00",
+      "date": "2026-12-22T15:41:42+00:00",
       "cat": "Science"
     },
     {
-      "title": "Trump administration revives proposal to expand association health plans",
-      "url": "https://www.healthcaredive.com/news/trump-administration-revives-proposal-to-expand-association-health-plans/886448/",
+      "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
+      "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
       "source": "Healthcare Dive",
-      "date": "2026-12-21T16:19:32+00:00",
+      "date": "2026-12-22T15:18:15+00:00",
       "cat": "Business"
     },
     {
-      "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-21T09:30:00+00:00",
+      "title": "Before departing, Congress improves health care for patients",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3B6aWE1SjNjMG40T2hBdHR5S1pSYWhiNFFrRW5yVlFYZjFEYWRHVWI0ZUJOb2Q2WTZEeDM5VUktejVKV0JnZG1CWEhoNkk3Slg5WTJoazJNZjQtU0lha3BKRzVTZ0RMQXhVdTRPaGVXcnNJek90Y1FsSnJPSkhHUHNwWGVtMzR1RFk4RVJFc3dlWURVZ3FISk1MUFByZW9QUmk4OVRYRks?oc=5",
+      "source": "AMA",
+      "date": "2026-12-21T15:21:43+00:00",
       "cat": "Training"
     },
     {
-      "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
-      "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+      "title": "Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees",
+      "url": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
       "source": "KFF Health News",
-      "date": "2026-12-22T10:00:00+00:00",
+      "date": "2026-12-23T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
@@ -73,41 +108,6 @@
       "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
       "source": "STAT",
       "date": "2026-12-21T09:30:00+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "The new drug talk parents — and physicians — are having with teens",
-      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-22T09:30:00+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "UnitedHealth hit with $2M fine for overcharging MA patients",
-      "url": "https://www.healthcaredive.com/news/unitedhealth-hit-with-2m-fine-for-overcharging-ma-patients/886435/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-21T15:51:48+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Funding for Teaching Health Center Graduate Medical Education Program D-305.955",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSEV2LUR1eGV3WEU2ajAya0UtWGhoU3RvR19JTktVQ1EyeG9fTkdqYUc3SFdORDlEZEF2bTJUYmpINXN1U1pJZmk2WGR5X1FjUy1oRjBUdzI4el9HQTdvMFNESzVfc1N4T29MMnFFNkxpRlhabDcyZVV1SDdYMERUdF9LV0dhWWJ4LW1Jei1GeTF3dkxsTld6WjAwV3RiMEFFc0tweTVOWVphZ05Ga053SWUwcmFaV2dIZDN2cTVGdjN3b2s4c1BRTG04czVrQmFLblVtaGVYcVB2SUpqQ0lGaGZROERMZ1REUkZ1SVhlb2lvMkNjYkFMOURwZFFUcTgzeE1VWHhpWWpicWxhXy1zTmszR0hmWnVJSHEtdXlpaUNxWVRW?oc=5",
-      "source": "AMA",
-      "date": "2026-12-21T06:41:21+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs",
-      "url": "https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/",
-      "source": "KFF Health News",
-      "date": "2026-12-22T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
-      "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-21T15:29:11+00:00",
       "cat": "Innovation"
     }
   ]
