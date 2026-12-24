@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-23T14:10:51.095577+00:00",
+  "updated": "2026-12-24T14:10:16.741337+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "title": "New vaccine tested in mice may prevent stomach cancer",
+      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-22T15:52:19+00:00",
+      "date": "2026-12-23T19:00:00+00:00",
       "cat": "Science"
     },
     {
-      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVBRblVHV2xRdVJiQ2RCVjVlTkJiSEI5TEY5ckpMV3o4MlNVLXJEOGlPMUp0ZmJkYTBpMkJwSWVVY2lYS0didjdNaDlQaTdjT2w5Z2NpamZ5VENnRHBJX0p2REpFRGJOaEZWMXc5ZXpHeVJoblFsUnFwS1FaLS1Ra1NqS01lS3FuUWdzU3dIelZ1MGlMVkM2VEs5Z0tsb3B4SzlyVG5sZlI1MFpwTjFKbEYwRng0bTlqQ2ZoVDdJUGN6a08yZi1qaQ?oc=5",
-      "source": "CMS",
-      "date": "2026-12-23T08:09:57+00:00",
+      "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+      "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-23T15:20:17+00:00",
       "cat": "Business"
     },
     {
@@ -27,31 +27,31 @@
       "cat": "Training"
     },
     {
-      "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
-      "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+      "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-22T11:00:00+00:00",
+      "date": "2026-12-24T09:30:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-23T09:30:00+00:00",
+      "title": "Breakthrough device policy passes in Congress’ healthcare package",
+      "url": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
+      "source": "MedTech Dive",
+      "date": "2026-12-23T15:30:20+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
-      "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-22T15:46:59+00:00",
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-23T17:09:57+00:00",
       "cat": "Science"
     },
     {
-      "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
-      "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-22T15:50:26+00:00",
+      "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMlcxbDVudG1ZLVBQOVdCRHQ3cHBnMzdWaFFtcnh4Y3ZSS1FWR00yczhiQmRITkhxWEl4ZC1PSlFjRHJ6eUJpREJ0UWJnMmVXVFBwU25VdlAteWhYRnpuSmNyTVp2LUN5YWthemphVFJNZTc4TDJQS1VxWmYxQTFUZ0JQc1BsT2tiSkw0LUpvS1c4M1BhVFJKSXo0SDBjVGItTThiOS02akJnemhHTnRPT3pWalBVZUZTaFYxY2wwNkZ4MnJwNWlRNGgySUF3cDNJTzdLTUthUVVRZzZkR3VNUlBNZHJ3YW1FSk5FbUF6bTZPN1RoOXZMaWRUMGd2UW52Vl96d0g1N1dqd2JadkZPNzRn?oc=5",
+      "source": "CMS",
+      "date": "2026-12-24T01:24:13+00:00",
       "cat": "Business"
     },
     {
@@ -62,31 +62,31 @@
       "cat": "Training"
     },
     {
-      "title": "Listen to the Latest ‘KFF Health News Minute’",
-      "url": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
-      "source": "KFF Health News",
-      "date": "2026-12-23T10:01:06+00:00",
+      "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+      "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-24T09:30:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
-      "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-21T09:30:00+00:00",
+      "title": "Top medtech AI stories of 2026",
+      "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
+      "source": "MedTech Dive",
+      "date": "2026-12-23T14:23:11+00:00",
       "cat": "Innovation"
     },
     {
-      "title": "Deaths caused by infectious diseases are falling, study reports",
-      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+      "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-22T15:41:42+00:00",
+      "date": "2026-12-23T15:28:21+00:00",
       "cat": "Science"
     },
     {
-      "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
-      "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
+      "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
+      "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
       "source": "Healthcare Dive",
-      "date": "2026-12-22T15:18:15+00:00",
+      "date": "2026-12-22T15:50:26+00:00",
       "cat": "Business"
     },
     {
@@ -97,17 +97,17 @@
       "cat": "Training"
     },
     {
-      "title": "Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees",
-      "url": "https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/",
+      "title": "13 Disease Briefings in 16 Months: A Peek at How RFK Jr. Spent His Time",
+      "url": "https://kffhealthnews.org/public-health/rfk-jr-disease-briefings-how-he-spends-workdays/",
       "source": "KFF Health News",
-      "date": "2026-12-23T10:00:00+00:00",
+      "date": "2026-12-24T10:00:00+00:00",
       "cat": "Policy & ethics"
     },
     {
-      "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
       "source": "STAT",
-      "date": "2026-12-21T09:30:00+00:00",
+      "date": "2026-12-23T09:30:00+00:00",
       "cat": "Innovation"
     }
   ]
