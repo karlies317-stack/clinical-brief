@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-25T13:59:27.102695+00:00",
+  "updated": "2026-12-26T13:51:41.702284+00:00",
   "mode": "live",
   "failed": [
     "NIH"
   ],
   "stories": [
     {
-      "title": "New vaccine tested in mice may prevent stomach cancer",
-      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-23T19:00:00+00:00",
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-25T12:33:38+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcDZQLVZjYy1ZYkQxbFdURnRFT2xuLUl5bW85czBURWJTdzVscEZ1UEpMN0t5VGJ2ZXNSbjE3VmtsYmtLZ0ItcGZLNE9JV1AxMGN6a1FlSTRzUlJxczR4cDMwcHU1d28?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
       "source": "CMS",
-      "date": "2026-12-24T22:32:04+00:00",
+      "date": "2026-12-25T22:16:43+00:00",
       "cat": "Business"
     },
     {
-      "title": "Guest Opinions - AAMC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-24T18:47:35+00:00",
+      "title": "Quiet Nurturance: A Teacher’s Reflection on the Intergenerational Legacy of Organ Donation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkdDeG13TkIxeDl4VWdqZDF5NGcwNGVLbEJRSjFTSVozRmpvRHZfc25kc0tiX0dkc3pDR2pDd25Nek9lYVJMbnRWVGZCSm1aUUVrOVVSMzBGSXdNWmxGME0wVnpDTURuYXRvQW5TSEpHNUhqNjY3RkM4RW5nWEtoRHhOemxqT3F1WC04YVBFc0x4TnQ3RXI5OU5IX2ZJVlFyTE4tZDVWN1AzTTQ?oc=5",
+      "source": "Academic Medicine",
+      "date": "2026-12-24T19:37:46+00:00",
       "cat": "Training"
     },
     {
@@ -41,10 +41,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-23T17:09:57+00:00",
+      "date": "2026-12-25T08:56:25+00:00",
       "cat": "Science"
     },
     {
@@ -55,10 +55,10 @@
       "cat": "Business"
     },
     {
-      "title": "Public Health | Health Care Delivery & Managing Health Crises| AMA",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4RE5YUkFJaEI1ZmpwQlJSOUFybWltbUk5UjJVQ3ktSkc3QUxXMkpzenlFblh5eEh0MDhHT0hfaEpvSEhZVTdkRmZpTTcyd28?oc=5",
-      "source": "AMA",
-      "date": "2026-12-23T08:00:00+00:00",
+      "title": "Guest Opinions - AAMC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
+      "source": "AAMC",
+      "date": "2026-12-24T18:47:35+00:00",
       "cat": "Training"
     },
     {
@@ -76,10 +76,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
-      "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
-      "source": "STAT",
-      "date": "2026-12-23T15:28:21+00:00",
+      "title": "A common dietary fat may be fueling chronic itching",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+      "source": "ScienceDaily",
+      "date": "2026-12-25T03:27:26+00:00",
       "cat": "Science"
     },
     {
@@ -90,10 +90,10 @@
       "cat": "Business"
     },
     {
-      "title": "What kind of signing bonus might you get out of physician residency?",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa0l6anlrX0k5eExDMkRoZzluaGxScTZBZ2g3eC1ic3VXODVaeXFhUHhseW4ybm44SS1XZnVCLUtlNEYxWW5ROWtuMGNMVWpkS1VCV2lORWJERDZYQU8tVnBRU3hEUTRhc3J0dndsd09xRmw0QlJTVUhQeTZnWG1XUFpyaW43MnJkYU1GbWJBNXh1UmlRQjhNeHJ1X294azUwajY1Y3pfUUxPWnRDd0JnMV9fc1pIWmo2LWZaUFU4Q3Q2QQ?oc=5",
+      "title": "Public Health | Health Care Delivery & Managing Health Crises| AMA",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4RE5YUkFJaEI1ZmpwQlJSOUFybWltbUk5UjJVQ3ktSkc3QUxXMkpzenlFblh5eEh0MDhHT0hfaEpvSEhZVTdkRmZpTTcyd28?oc=5",
       "source": "AMA",
-      "date": "2026-12-22T14:18:02+00:00",
+      "date": "2026-12-23T08:00:00+00:00",
       "cat": "Training"
     },
     {
