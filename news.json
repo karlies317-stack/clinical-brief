@@ -1,15 +1,20 @@
 {
-  "updated": "2026-12-26T13:51:41.702284+00:00",
+  "updated": "2026-12-27T13:54:02.297947+00:00",
   "mode": "live",
   "failed": [
-    "NIH"
+    "NIH",
+    "AAMC",
+    "Academic Medicine",
+    "FDA",
+    "CMS",
+    "AMA"
   ],
   "stories": [
     {
-      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-25T12:33:38+00:00",
+      "date": "2026-12-26T13:54:53+00:00",
       "cat": "Science"
     },
     {
@@ -41,10 +46,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "Ozempic may become less effective every time you stop and restart it",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-25T08:56:25+00:00",
+      "date": "2026-12-26T12:06:22+00:00",
       "cat": "Science"
     },
     {
@@ -76,10 +81,10 @@
       "cat": "Innovation"
     },
     {
-      "title": "A common dietary fat may be fueling chronic itching",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+      "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
       "source": "ScienceDaily",
-      "date": "2026-12-25T03:27:26+00:00",
+      "date": "2026-12-26T12:50:01+00:00",
       "cat": "Science"
     },
     {
