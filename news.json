@@ -1,34 +1,64 @@
 {
-  "updated": "2026-12-27T13:54:02.297947+00:00",
+  "updated": "2026-12-28T14:19:39.855135+00:00",
   "mode": "live",
   "failed": [
-    "NIH",
-    "AAMC",
-    "Academic Medicine",
-    "FDA",
-    "CMS",
-    "AMA"
+    "NIH"
   ],
   "stories": [
     {
-      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-26T13:54:53+00:00",
+      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-28T09:30:00+00:00",
       "cat": "Science"
     },
     {
       "title": "- Centers for Medicare & Medicaid Services | CMS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWZXbXg4LUdldGYzYVVMWG5zdVJIbG1maWFRcW9sVDUxYnlBMGVFMG1jbW5iN2dUbGxsSTNHTXhVT0VVV0ptc2l4QkpOd3JrTUFQMGtDY3dWbkZUTHRPRENHTEJoWHdjb3NZTXRvR2ROazRtb1NuNTRGSER1OHRadVptUlFNcG5DOFE2Q2xTYUNsTWRIS09IRHN4VVZFU3hZY3lucXVDVUtRVGI4SHdfWnVUZWdLQnNJZWVqX3V2NzZCdC1lMk5wVmt3SzZzSEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcDZQLVZjYy1ZYkQxbFdURnRFT2xuLUl5bW85czBURWJTdzVscEZ1UEpMN0t5VGJ2ZXNSbjE3VmtsYmtLZ0ItcGZLNE9JV1AxMGN6a1FlSTRzUlJxczR4cDMwcHU1d28?oc=5",
       "source": "CMS",
-      "date": "2026-12-25T22:16:43+00:00",
+      "date": "2026-12-28T03:45:12+00:00",
       "cat": "Business"
     },
     {
-      "title": "Quiet Nurturance: A Teacher’s Reflection on the Intergenerational Legacy of Organ Donation",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkdDeG13TkIxeDl4VWdqZDF5NGcwNGVLbEJRSjFTSVozRmpvRHZfc25kc0tiX0dkc3pDR2pDd25Nek9lYVJMbnRWVGZCSm1aUUVrOVVSMzBGSXdNWmxGME0wVnpDTURuYXRvQW5TSEpHNUhqNjY3RkM4RW5nWEtoRHhOemxqT3F1WC04YVBFc0x4TnQ3RXI5OU5IX2ZJVlFyTE4tZDVWN1AzTTQ?oc=5",
+      "title": "Is your USMLE Step 1 prep plan working? 4 signs you’re on track",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQm5sc2RCOE9aOHNBZThzSTZVbDlvTXN6OGt5MEk1bk1OMjZNUlQwRE5LR1BXdkRDdG5lR29scWFoZDF6c1QxUmM0b0RabDM2Smp3XzZMM2plMzREOGNHT3BmaW9Ocm5WQW42c2g1T05JUFByNjdfaE15SkJEZk5PclhlYnh2eFhaZjBmT1poM2c5T0VnOGVtSU5oV3FfWk1PVVJhQ3o1ZkxtRm90ak9LbVpiN1JuV3MtWEx2NWJB?oc=5",
+      "source": "AMA",
+      "date": "2026-12-28T13:00:00+00:00",
+      "cat": "Training"
+    },
+    {
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-28T09:30:00+00:00",
+      "cat": "Policy & ethics"
+    },
+    {
+      "title": "STAT+: 3 major trends to watch in telehealth",
+      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-28T09:30:00+00:00",
+      "cat": "Innovation"
+    },
+    {
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-28T09:30:00+00:00",
+      "cat": "Science"
+    },
+    {
+      "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+      "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-23T15:20:17+00:00",
+      "cat": "Business"
+    },
+    {
+      "title": "Translation decisions are methodological choices: a call for transparent reporting in health professions education research",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VtY2dwOWN4WkFDTnd0Rm9kejdVVlJZZEV2M3FUeFg3VXBGUTh3aWRqcjk0dWE3OGNLOWozTmNXUkx2c3VVeHJXaXZndzlWcEJSRVBtWGJ6TE52WWN4eklpVVIxaDh6SUxzaWFab0F3dXRzWk9WWjhTWlhoZTRTSXBMdU1oQmE1Z2d4SXdreFlQSzFZYl9Z?oc=5",
       "source": "Academic Medicine",
-      "date": "2026-12-24T19:37:46+00:00",
+      "date": "2026-12-27T06:05:40+00:00",
       "cat": "Training"
     },
     {
@@ -46,24 +76,24 @@
       "cat": "Innovation"
     },
     {
-      "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-26T12:06:22+00:00",
+      "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+      "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+      "source": "STAT",
+      "date": "2026-12-28T09:30:00+00:00",
       "cat": "Science"
     },
     {
-      "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
-      "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+      "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
+      "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
       "source": "Healthcare Dive",
-      "date": "2026-12-23T15:20:17+00:00",
+      "date": "2026-12-22T15:50:26+00:00",
       "cat": "Business"
     },
     {
-      "title": "Guest Opinions - AAMC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3SGxmMnZWNHBwMFI4MEZUeUhoN3lyYnhEUndHa1lzNjJPLVY5UzJQY0tOLWg3aG9xTFd6OXNwM3d4UkpOcy1DSnhZbzJmZjVDV0hxTjUxc3B2enFlV2ZaNzlR?oc=5",
-      "source": "AAMC",
-      "date": "2026-12-24T18:47:35+00:00",
+      "title": "Anticipatory empathy",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGVLNzlQZ3dSLUNXN0N0WWtRVGZXUmpyaFJfY3JFNVFrcHIwXy1LeTBvb1NhM1d6SWdkTlliZldxV01PS0lZNXk3ZDRoQnNUaThaMWdRLTNTbHNvajJGOWhRQk0wdzBGUlExeU93SWhDYW5CS2kzU21mOU5ZMlNFWlBjMmczUmJZMHhGTVVQQUo3TktrbkRR?oc=5",
+      "source": "Academic Medicine",
+      "date": "2026-12-27T09:11:15+00:00",
       "cat": "Training"
     },
     {
@@ -78,41 +108,6 @@
       "url": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
       "source": "MedTech Dive",
       "date": "2026-12-23T15:30:20+00:00",
-      "cat": "Innovation"
-    },
-    {
-      "title": "Scientists discover a surprising reason why your heart can’t heal itself",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-      "source": "ScienceDaily",
-      "date": "2026-12-26T12:50:01+00:00",
-      "cat": "Science"
-    },
-    {
-      "title": "AHA, hospitals file emergency motion to stop 340B rebate model",
-      "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-22T15:50:26+00:00",
-      "cat": "Business"
-    },
-    {
-      "title": "Public Health | Health Care Delivery & Managing Health Crises| AMA",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4RE5YUkFJaEI1ZmpwQlJSOUFybWltbUk5UjJVQ3ktSkc3QUxXMkpzenlFblh5eEh0MDhHT0hfaEpvSEhZVTdkRmZpTTcyd28?oc=5",
-      "source": "AMA",
-      "date": "2026-12-23T08:00:00+00:00",
-      "cat": "Training"
-    },
-    {
-      "title": "13 Disease Briefings in 16 Months: A Peek at How RFK Jr. Spent His Time",
-      "url": "https://kffhealthnews.org/public-health/rfk-jr-disease-briefings-how-he-spends-workdays/",
-      "source": "KFF Health News",
-      "date": "2026-12-24T10:00:00+00:00",
-      "cat": "Policy & ethics"
-    },
-    {
-      "title": "Top medtech AI stories of 2026",
-      "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
-      "source": "MedTech Dive",
-      "date": "2026-12-23T14:23:11+00:00",
       "cat": "Innovation"
     }
   ]
